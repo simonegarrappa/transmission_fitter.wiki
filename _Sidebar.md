@@ -7,3 +7,4 @@
 ***
 # Calibration and light curve generation
 
+* [Light curve generation]()
