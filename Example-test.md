@@ -21,6 +21,6 @@ abscal_analysis.calibrate_example_catalogs(cattype='single',resfilename=resfilen
 Now you can plot Fig. 7 of the paper with
 
 ```python
-resfile_diag =os.path.join(res_folder,'FullImage_diagnostic_Single.pdf')
+resfile_diag = os.path.join(res_folder,'FullImage_diagnostic_Single.pdf')
 abscal_analysis.plot_residuals_diagnostic_fullimage(resfile_diag,figtitle='Single exposure (20s)')
 ```
