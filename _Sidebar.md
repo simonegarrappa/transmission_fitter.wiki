@@ -1,5 +1,5 @@
 # transmission_fitter Wiki 
 
 * [Home](https://github.com/simonegarrappa/transmission_fitter/wiki)
-* [Install]
+* [Install](https://github.com/simonegarrappa/transmission_fitter/Install)
 * [Example test]
