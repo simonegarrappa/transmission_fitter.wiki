@@ -1,4 +1,4 @@
-** transmission_fitter Wiki **
+### transmission_fitter Wiki 
 
 * [Home](https://github.com/simonegarrappa/transmission_fitter/wiki)
 * [Install]
