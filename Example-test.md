@@ -16,3 +16,11 @@ res_folder = '/Users/astrosimo/Analysis/WIS/tmp_folder' #Folder where the result
 resfilename = os.path.join(res_folder,'TmpResults') #Name of the results file
 abscal_analysis.calibrate_example_catalogs(cattype='single',resfilename=resfilename)    #Calibrate the example catalogs from top panels of Fig. 7 of the paper
 ```
+
+
+Now you can plot Fig. 7 of the paper with
+
+```python
+resfile_diag =os.path.join(res_folder,'FullImage_diagnostic_Single.pdf')
+abscal_analysis.plot_residuals_diagnostic_fullimage(resfile_diag,figtitle='Single exposure (20s)')
+```
